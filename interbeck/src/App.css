@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0b0f14;
+  color: #fff;
+}
+
+/* HEADER */
+.header {
+  padding: 20px;
+  border-bottom: 1px solid #1f2a36;
+}
+
+/* STATUS PRINCIPAL */
+.status-main {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.status {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 10px 30px;
+  border-radius: 10px;
+}
+
+.status.on {
+  color: #00ff9f;
+  text-shadow: 0 0 10px #00ff9f;
+}
+
+.status.off {
+  color: #ff3b3b;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARDS */
+.card {
+  background: #111823;
+  border: 1px solid #1f2a36;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* BOTÕES */
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #0077ff;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.stop {
+  background: #ff3b3b;
+}
+
+/* INDICADORES */
+.indicator {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.led {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.led.on {
+  box-shadow: 0 0 10px currentColor;
+}
+
+/* DADOS */
+.data {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  background: #0b1118;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* ROBÔ */
+.robot img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.robot.active {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+/* INFO */
+.info {
+  margin-top: 10px;
+  opacity: 0.7;
+}
